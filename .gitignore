@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+
+# Private WhatsApp data
+raw data/*
+data/*
+
+# Generated graph outputs
+outputs/*
+exports/*
+
+# Keep folder structure
+!raw data/.gitkeep
+!data/.gitkeep
+!outputs/.gitkeep
+!exports/.gitkeep
+
+# Do NOT ignore annotations
+# annotations/ should be committed

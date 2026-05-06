@@ -1,0 +1,12 @@
+{
+  "description": "Default narrative annotation for the yearly participation chart.",
+  "annotations": [
+    {
+      "x": 100,
+      "y": 0.94,
+      "yref": "paper",
+      "font_size": 10,
+      "text": " <span style='color:#e45756'><b>New participant drowns out quieter members</b><br></span>In 2022, in a group chat with four people, a fifth person joined<br>at the start of the year. After joining, the percentage<br>of conversation from the 3rd and 4th person decreased significantly."
+    }
+  ]
+}

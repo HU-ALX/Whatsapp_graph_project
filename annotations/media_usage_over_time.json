@@ -1,0 +1,27 @@
+{
+  "description": "Default vertical marker and narrative annotation for the media usage chart.",
+  "shapes": [
+    {
+      "type": "line",
+      "x0": "2022-07-01",
+      "x1": "2022-07-01",
+      "y0": 0,
+      "y1": 0.85,
+      "xref": "x",
+      "yref": "paper",
+      "line": {
+        "color": "#e45756",
+        "width": 1
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "x": "2022-07-01",
+      "y": 0.85,
+      "yref": "paper",
+      "font_size": 10,
+      "text": "<span style='color:#e45756'><b>Two members of a five-person WhatsApp group started working</b><br></span><span style='color:#7A7A7A'>Since two members started working in July 2022, <b>sticker</b> usage has dropped,<br>while <b>image</b> sharing has risen."
+    }
+  ]
+}

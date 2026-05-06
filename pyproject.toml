@@ -1,0 +1,105 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "whatsapp-graphs"
+version = "0.1.0"
+description = "Typed, modular Plotly graph generator for WhatsApp CSV exports."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "plotly>=5.20",
+    "scikit-learn>=1.4",
+    "streamlit>=1.36",
+    "wa-analyzer @ git+https://github.com/raoulg/MADS-DAV.git",
+]
+
+[project.scripts]
+whatsapp-graphs = "whatsapp_graphs.cli:main"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.10",
+    "pandas-stubs>=2.2",
+    "pytest>=8.0",
+    "ruff>=0.8",
+]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whatsapp_graphs"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "A",      # flake8-builtins
+    "ANN",    # annotations
+    "ARG",    # unused arguments
+    "B",      # bugbear
+    "C4",     # comprehensions
+    "D",      # pydocstyle
+    "DTZ",    # timezone safety
+    "E",      # pycodestyle errors
+    "EM",     # exception messages
+    "F",      # pyflakes
+    "FA",     # future annotations
+    "I",      # import sorting
+    "ICN",    # import conventions
+    "ISC",    # implicit string concat
+    "N",      # naming
+    "PERF",   # performance
+    "PIE",    # misc cleanup
+    "PL",     # pylint subset
+    "PT",     # pytest style
+    "PTH",    # pathlib
+    "RET",    # returns
+    "RUF",    # ruff rules
+    "SIM",    # simplify
+    "TCH",    # type-checking imports
+    "UP",     # pyupgrade
+    "W",      # pycodestyle warnings
+]
+ignore = [
+    "ANN401",  # Any is acceptable at tool and library boundaries.
+    "D203",    # Prefer no blank line before class docstring.
+    "D213",    # Prefer multi-line docstring summary on first line.
+    "EM101",   # Short literal error messages are clearer for this small CLI.
+    "EM102",   # f-string error messages are acceptable here.
+    "PLR0913", # Plot helpers naturally accept several style parameters.
+    "PLR0914", # Data analysis functions often need intermediate variables.
+    "PLR0915", # Figure builders are clearer as sequential chart recipes.
+    "PLR2004", # Numeric constants in chart code are intentional.
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["D100", "D103", "ANN201"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.12"
+files = ["src"]
+disallow_untyped_defs = true
+no_implicit_optional = true
+warn_return_any = true
+warn_unused_configs = true
+strict_equality = true
+ignore_missing_imports = true
+show_error_codes = true
+pretty = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

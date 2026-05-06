@@ -1,0 +1,13 @@
+{
+  "description": "Default narrative annotation for the hourly link activity chart.",
+  "annotations": [
+    {
+      "x": 18.6,
+      "y": 0.96,
+      "yref": "paper",
+      "font_size": 10,
+      "font_color": "#7A7A7A",
+      "text": "<span style='color:#e45756'><b>High volume of links are sent at midnight</b></span><br>In a WhatsApp chat of a couple, there is a surge of links around midnight.<br>When the couple is apart, they send video links to watch together before sleeping."
+    }
+  ]
+}

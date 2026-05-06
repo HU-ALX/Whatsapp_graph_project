@@ -1,0 +1,50 @@
+{
+  "description": "Default before/after markers and annotations for the conversation length shift chart.",
+  "shapes": [
+    {
+      "type": "line",
+      "x0": 38,
+      "x1": 38,
+      "y0": 0.73,
+      "y1": 1,
+      "xref": "x",
+      "yref": "paper",
+      "line": {
+        "color": "#e45756",
+        "width": 1
+      }
+    },
+    {
+      "type": "line",
+      "x0": 31,
+      "x1": 31,
+      "y0": 0.87,
+      "y1": 1,
+      "xref": "x",
+      "yref": "paper",
+      "line": {
+        "color": "#636EFA",
+        "width": 1
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "x": 38,
+      "y": 1,
+      "yref": "paper",
+      "font_size": 10,
+      "text": "<span style='color:#e45756'><b>After moving in</b><br></span><span style='color:#7A7A7A'>Since a couple moved in together, the average character length of a message has increased.<br>This can be observed in the difference between the message character distributions before and<br>after moving in together."
+    },
+    {
+      "x": 31,
+      "y": 1,
+      "yref": "paper",
+      "xanchor": "right",
+      "align": "right",
+      "font_size": 10,
+      "font_color": "#636EFA",
+      "text": "<span style='color:#636EFA'><b>Before moving in</b><br></span>"
+    }
+  ]
+}

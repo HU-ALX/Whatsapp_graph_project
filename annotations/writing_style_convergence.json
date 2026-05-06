@@ -1,0 +1,12 @@
+{
+  "description": "Default narrative annotation for the writing style convergence chart.",
+  "annotations": [
+    {
+      "x": "2022-08-01",
+      "y": 1,
+      "yref": "paper",
+      "font_size": 10,
+      "text": "<span style='color:#e45756'><b>Writing style is more alike during the vacation</b><br></span><span style='color:#7A7A7A'>In a group chat of three people, during the planning of a vacation and the vacation itself,<br>the writing patterns are more similar and consistent compared to other periods."
+    }
+  ]
+}
