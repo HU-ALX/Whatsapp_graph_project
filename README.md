@@ -124,6 +124,8 @@ If you choose `Generate without annotation`, the graph is generated without anno
 
 **Warning: Only use annotations if they fit with the graph, depending on the annotation type, if it is not compatible with the graph this can generate errors. To generate an annotation for a new graph, use the dashboard.**
 
+**Note: Each script for generating a visualisation also contains specific parameters for the plot type. If these parameters require adjustment for a new graph, go to `src/plots/` and adjust the corrosponding config class, which is present near the top of the script.**
+
 The graph is saved as a timestamped HTML file in `outputs/`, for example:
 
 ```text
